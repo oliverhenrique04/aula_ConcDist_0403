@@ -61,7 +61,7 @@ if __name__ == '__main__':
     inicio = time.time()
     encontrada = False
 
-    for tamanho_atual in range(1, 13):
+    for tamanho_atual in range(1, 10):
         print(f"  -> Testando combinações com {tamanho_atual} dígitos...")
         
         if tamanho_atual <= 2:
@@ -92,4 +92,5 @@ if __name__ == '__main__':
     if encontrada:
         print(f" Tempo total gasto: {tempo_gasto} segundos.")
     else:
+
         print(f"\n A senha não foi encontrada nas combinações de 1 a 12 dígitos.")
